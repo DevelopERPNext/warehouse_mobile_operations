@@ -1,0 +1,50 @@
+Code,Text (English),Text (Arabic)
+WMO User,WMO User,مستخدم عمليات المخازن
+Warehouse Transfer Request Operations,Warehouse Transfer Request Operations,عمليات طلب نقل المخزون
+WTRO Item,WTRO Item,صنف طلب نقل المخزون
+Warehouse Delivery Request Operations,Warehouse Delivery Request Operations,عمليات طلب صرف المخزون
+WDRO Item,WDRO Item,صنف طلب صرف المخزون
+WMO Settings,WMO Settings,إعدادات عمليات المخازن
+from_warehouse,From Warehouse,من مخزن
+to_warehouse,To Warehouse,إلى مخزن
+batch_no,Batch No,رقم الباتش
+item_code,Item Code,كود الصنف
+item_name,Item Name,اسم الصنف
+qty,Quantity,الكمية
+uom,UOM,وحدة القياس
+s_warehouse,Source Warehouse,المخزن المصدر
+t_warehouse,Target Warehouse,المخزن الهدف
+available_qty,Available Qty,الكمية المتاحة
+rate,Rate,السعر
+amount,Amount,الإجمالي
+customer,Customer,العميل
+company,Company,الشركة
+posting_date,Posting Date,تاريخ المعاملة
+posting_time,Posting Time,وقت المعاملة
+total_qty,Total Qty,إجمالي الكمية
+linked_document,Linked Document,المستند المرتبط
+remarks,Remarks,ملاحظات
+cancel,Cancel,إلغاء
+submit,Submit,اعتماد
+save,Save,حفظ
+create,Create,إنشاء
+edit,Edit,تعديل
+delete,Delete,حذف
+back,Back,رجوع
+loading,Loading,جاري التحميل
+no_data,No Data,لا توجد بيانات
+search,Search,بحث
+scan,Scan,مسح
+camera,Camera,الكاميرا
+batch,Batch,باتش
+warehouse,Warehouse,مستودع
+item,Item,صنف
+draft,Draft,مسودة
+submitted,Submitted,معتمد
+cancelled,Cancelled,ملغي
+all,All,الكل
+yes,Yes,نعم
+no,No,لا
+confirm,Confirm,تأكيد
+success,Success,نجاح
+error,Error,خطأ

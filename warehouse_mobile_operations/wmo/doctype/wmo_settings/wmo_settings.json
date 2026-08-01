@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_events_in_timeline": 0,
+ "autoname": "",
+ "creation": "2026-07-29 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "general_settings_section",
+  "use_additional_settings_defaults",
+  "restrict_to_owner",
+  "merge_duplicate_scan_rows",
+  "auto_submit_generated_docs",
+  "cancel_linked_on_cancel",
+  "set_omsteel_flags_on_generated_docs",
+  "default_scan_qty"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_settings_section",
+   "fieldtype": "Section Break",
+   "label": "General Settings"
+  },
+  {
+   "default": "1",
+   "fieldname": "use_additional_settings_defaults",
+   "fieldtype": "Check",
+   "label": "Use Additional Settings Defaults"
+  },
+  {
+   "default": "1",
+   "fieldname": "restrict_to_owner",
+   "fieldtype": "Check",
+   "label": "Restrict to Owner"
+  },
+  {
+   "default": "1",
+   "fieldname": "merge_duplicate_scan_rows",
+   "fieldtype": "Check",
+   "label": "Merge Duplicate Scan Rows"
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_submit_generated_docs",
+   "fieldtype": "Check",
+   "label": "Auto Submit Generated Documents"
+  },
+  {
+   "default": "1",
+   "fieldname": "cancel_linked_on_cancel",
+   "fieldtype": "Check",
+   "label": "Cancel Linked on Cancel"
+  },
+  {
+   "default": "1",
+   "fieldname": "set_omsteel_flags_on_generated_docs",
+   "fieldtype": "Check",
+   "label": "Set Omsteel Flags on Generated Documents"
+  },
+  {
+   "default": "1",
+   "fieldname": "default_scan_qty",
+   "fieldtype": "Float",
+   "label": "Default Scan Quantity"
+  }
+ ],
+ "issingle": 1,
+ "istable": 0,
+ "max_attachments": 0,
+ "modified": "2026-07-29 00:00:00",
+ "modified_by": "Administrator",
+ "module": "wmo",
+ "name": "WMO Settings",
+ "naming_rule": "Set by user",
+ "nsm_parent_field": "",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
