@@ -1,5 +1,5 @@
 [project]
-name = "warehouse-mobile-operations"
+name = "warehouse_mobile_operations"
 authors = [
     { name = "Khattab", email = "khattab@example.com"}
 ]
