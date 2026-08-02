@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/assets/warehouse_mobile_operations/wmo/sw.js', { scope: '/assets/warehouse_mobile_operations/wmo/' })})}
